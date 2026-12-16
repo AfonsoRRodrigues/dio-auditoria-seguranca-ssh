@@ -1,0 +1,32 @@
+# RELATÓRIO – LABORATÓRIO DIO DE CIBERSEGURANÇA
+
+## 1. Ambiente
+- Sistema de testes: Kali Linux
+- Alvo autorizado: Motorola Moto G22
+- Sistema do alvo: Android 12
+- Serviço: OpenSSH 10.3
+- Porta: 8022
+- IP do alvo: 192.168.0.106
+
+## 2. Ferramentas
+- Nmap 7.99
+- Medusa 2.3
+- Termux
+
+## 3. Testes realizados
+1. Descoberta da porta SSH com Nmap.
+2. Identificação do serviço OpenSSH.
+3. Conexão SSH autenticada.
+4. Tentativa de acesso com usuário inexistente.
+5. Consulta dos registros do Android com logcat.
+
+## 4. Resultados
+- Porta SSH identificada como aberta.
+- Autenticação válida aceita.
+- Usuário inexistente rejeitado.
+- Registros de falhas e acessos encontrados no Android.
+
+## 5. Conclusão
+O laboratório demonstrou o funcionamento da autenticação SSH, a identificação de serviços de rede e a importância dos registros para auditoria e monitoramento de segurança.
+
+Os testes foram realizados em dispositivo próprio e ambiente controlado.

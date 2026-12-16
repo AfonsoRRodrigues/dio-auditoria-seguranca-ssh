@@ -1,0 +1,57 @@
+EVIDENCIAS TECNICAS - PROJETO DIO
+
+1. NMAP
+IP: 192.168.0.106
+Porta: 8022
+Estado: OPEN
+Servico: SSH
+Versao: OpenSSH 10.3
+
+2. CONEXAO SSH
+Usuario: u0_a185
+Resultado: AUTENTICACAO ACEITA
+
+3. TESTE DE USUARIO INEXISTENTE
+Usuario: usuario_inexistente
+Resultado: PERMISSION DENIED
+
+4. LOGCAT
+Falhas de autenticacao identificadas.
+Acesso autorizado identificado.
+IP de origem: 192.168.0.101
+
+5. CONCLUSAO
+O servidor SSH aceitou o usuario autorizado
+e rejeitou o usuario inexistente.
+Os eventos foram registrados pelo Android.
+
+6. AUTENTICACAO POR CHAVE SSH
+Algoritmo: Ed25519
+Usuario: u0_a185
+Porta: 8022
+Autenticacao por chave publica: SUCESSO
+PasswordAuthentication: NO
+Resultado: ACESSO SSH CONFIRMADO
+
+7. CONFIGURACAO FINAL DE SEGURANCA SSH
+PasswordAuthentication: no
+PubkeyAuthentication: yes
+KbdInteractiveAuthentication: no
+Validacao de sintaxe: sshd -t sem erros
+Resultado: CONFIGURACAO VALIDADA
+
+8. MONITORAMENTO DE LOGS SSH
+Fonte: Android logcat
+IP de origem: 192.168.0.101
+Usuario: u0_a185
+Metodo: chave publica ED25519
+
+Eventos identificados:
+- 2 autenticacoes publickey aceitas.
+- 1 conexao encerrada antes da autenticacao.
+- Fingerprint da chave identificada.
+
+Conclusao:
+Os registros confirmam acessos autorizados
+por chave publica e permitem acompanhar
+eventos de conexao SSH.
